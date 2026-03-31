@@ -1,0 +1,133 @@
+/* LOGIN PAGE BACKGROUND */
+
+.login-page{
+
+height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+
+}
+
+
+/* LOGIN CARD */
+
+.login-card{
+
+background:white;
+
+padding:40px;
+border-radius:10px;
+
+width:350px;
+
+text-align:center;
+
+box-shadow:0 8px 25px rgba(0,0,0,0.3);
+
+}
+
+
+/* TITLE */
+
+.login-card h2{
+
+margin-bottom:25px;
+
+color:#203a43;
+
+}
+
+
+/* ROLE TOGGLE */
+
+.role-toggle{
+
+display:flex;
+justify-content:center;
+
+margin-bottom:20px;
+
+}
+
+.role-toggle button{
+
+flex:1;
+
+padding:10px;
+
+border:none;
+
+cursor:pointer;
+
+background:#e5e5e5;
+
+}
+
+.role-toggle button.active{
+
+background:#203a43;
+
+color:white;
+
+}
+
+
+/* INPUTS */
+
+.login-card input{
+
+width:100%;
+
+padding:12px;
+
+margin-bottom:15px;
+
+border-radius:5px;
+
+border:1px solid #ccc;
+
+}
+
+
+/* LOGIN BUTTON */
+
+.login-btn{
+
+width:100%;
+
+padding:12px;
+
+border:none;
+
+border-radius:5px;
+
+background:#203a43;
+
+color:white;
+
+font-weight:bold;
+
+cursor:pointer;
+
+}
+
+.login-btn:hover{
+
+background:#2c5364;
+
+}
+.error{
+color:red;
+font-size:13px;
+margin-bottom:8px;
+}
+
+.success{
+color:green;
+font-weight:bold;
+margin-top:10px;
+}

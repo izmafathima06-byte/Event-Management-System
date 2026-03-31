@@ -1,0 +1,87 @@
+/* PAGE BACKGROUND */
+
+.event-details-page{
+    min-height:80vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:60px 20px;
+}
+
+
+
+/* MAIN CARD */
+
+.event-details-card{
+    background:white;
+    padding:50px;
+    border-radius:14px;
+    max-width:700px;
+    width:100%;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+
+
+/* EVENT TITLE */
+
+.event-title{
+    font-size:38px;
+    margin-bottom:25px;
+    color:#203a43;
+}
+
+
+
+/* EVENT META DETAILS */
+
+.event-meta{
+    margin-bottom:25px;
+}
+
+.event-meta p{
+    font-size:18px;
+    margin:8px 0;
+    color:#555;
+}
+
+.event-meta span{
+    font-weight:600;
+    color:#203a43;
+}
+
+
+
+/* DESCRIPTION */
+
+.event-description{
+    margin-top:20px;
+}
+
+.event-description p{
+    font-size:16px;
+    line-height:1.7;
+    color:#444;
+}
+
+
+
+/* REGISTER BUTTON */
+
+.register-btn{
+    margin-top:30px;
+    padding:12px 28px;
+    border:none;
+    background:linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    color:white;
+    font-size:16px;
+    border-radius:6px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.register-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 6px 15px rgba(0,0,0,0.3);
+}

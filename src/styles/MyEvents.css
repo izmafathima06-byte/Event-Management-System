@@ -1,0 +1,49 @@
+.my-events-page{
+  padding:60px 20px;
+  text-align:center;
+  min-height:100vh;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  color:white;
+}
+
+.my-events-container{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  flex-wrap:wrap;
+  margin-top:40px;
+}
+
+.my-event-card{
+  background:white;
+  color:#203a43;
+  padding:25px;
+  width:260px;
+  border-radius:10px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.2);
+  transition:0.3s;
+}
+
+.my-event-card:hover{
+  transform:translateY(-6px);
+}
+
+.no-events{
+  margin-top:30px;
+  font-size:18px;
+}
+
+.cancel-btn{
+  margin-top:15px;
+  padding:10px;
+  width:100%;
+  border:none;
+  border-radius:6px;
+  background:#ff4d4d;
+  color:white;
+  cursor:pointer;
+}
+
+.cancel-btn:hover{
+  background:#e60000;
+}

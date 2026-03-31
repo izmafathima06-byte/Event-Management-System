@@ -1,0 +1,133 @@
+.dashboard-page{
+  padding:60px 40px;
+  background:#f4f7fa;
+  min-height:100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* HEADER */
+
+.dashboard-header{
+  text-align:center;
+  margin-bottom:60px;
+}
+
+.dashboard-header h1{
+  font-size:42px;
+  margin-bottom:12px;
+  color:#203a43;
+  letter-spacing:0.5px;
+}
+
+.dashboard-header p{
+  color:#6c757d;
+  font-size:18px;
+}
+
+
+/* DASHBOARD CARDS */
+
+.dashboard-cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
+  gap:30px;
+  margin-bottom:70px;
+}
+
+.dashboard-card{
+  text-decoration:none;
+  background:white;
+  padding:30px;
+  border-radius:14px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.08);
+  transition:all 0.3s ease;
+  position:relative;
+  overflow:hidden;
+  border:1px solid #eef1f5;
+}
+
+/* subtle top gradient line */
+.dashboard-card::before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:4px;
+  background:linear-gradient(to right, #0f2027, #203a43, #2c5364);
+}
+
+.dashboard-card:hover{
+  transform:translateY(-8px) scale(1.01);
+  box-shadow:0 12px 30px rgba(0,0,0,0.15);
+}
+
+.dashboard-card h2{
+  margin-bottom:12px;
+  color:#203a43;
+  font-size:22px;
+}
+
+.dashboard-card p{
+  color:#6c757d;
+  font-size:15px;
+  line-height:1.5;
+}
+
+
+/* HIGHLIGHTS */
+
+.dashboard-highlights{
+  text-align:center;
+}
+
+.dashboard-highlights h2{
+  margin-bottom:35px;
+  font-size:30px;
+  color:#203a43;
+}
+
+.highlight-container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+  gap:25px;
+}
+
+.highlight-card{
+  background:white;
+  padding:25px;
+  border-radius:14px;
+  box-shadow:0 6px 20px rgba(0,0,0,0.08);
+  transition:0.3s;
+  border:1px solid #eef1f5;
+  position:relative;
+}
+
+/* left accent line */
+.highlight-card::before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:20px;
+  height:60%;
+  width:4px;
+  background:linear-gradient(to bottom, #0f2027, #2c5364);
+  border-radius:5px;
+}
+
+.highlight-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 10px 25px rgba(0,0,0,0.12);
+}
+
+.highlight-card h3{
+  margin-bottom:10px;
+  color:#2c5364;
+  font-size:20px;
+}
+
+.highlight-card p{
+  color:#6c757d;
+  font-size:14.5px;
+  line-height:1.6;
+}

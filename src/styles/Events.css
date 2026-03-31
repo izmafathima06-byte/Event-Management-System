@@ -1,0 +1,115 @@
+.events-page{
+
+min-height:100vh;
+
+padding:60px 40px;
+
+text-align:center;
+
+color:white;
+
+background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+
+}
+
+/* TITLE */
+
+.events-page h1{
+
+margin-bottom:40px;
+
+font-size:36px;
+
+}
+
+/* EVENTS GRID */
+
+.events-container{
+
+display:grid;
+
+grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+
+gap:30px;
+
+}
+
+/* EVENT CARD */
+
+.event-card{
+
+background:white;
+
+color:black;
+
+border-radius:10px;
+
+overflow:hidden;
+
+box-shadow:0 8px 20px rgba(0,0,0,0.3);
+
+transition:0.3s;
+
+text-align:center;
+
+}
+
+.event-card:hover{
+
+transform:translateY(-8px);
+
+}
+
+/* IMAGE */
+
+.event-card img{
+
+width:100%;
+
+height:180px;
+
+object-fit:cover;
+
+}
+
+/* TEXT */
+
+.event-card h3{
+
+margin:15px 0 10px;
+
+}
+
+.event-card p{
+
+padding:0 15px 20px;
+
+color:#555;
+
+}
+
+/* BUTTON */
+
+.event-btn{
+
+margin-bottom:20px;
+
+padding:10px 20px;
+
+border:none;
+
+border-radius:6px;
+
+background:#203a43;
+
+color:white;
+
+cursor:pointer;
+
+}
+
+.event-btn:hover{
+
+background:#2c5364;
+
+}

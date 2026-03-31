@@ -1,0 +1,99 @@
+/* PAGE BACKGROUND */
+
+.event-register-page{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+}
+
+
+
+/* CARD */
+
+.event-register-card{
+background:white;
+padding:40px;
+width:380px;
+border-radius:12px;
+box-shadow:0 10px 30px rgba(0,0,0,0.25);
+text-align:center;
+}
+
+
+
+/* TITLE */
+
+.event-register-card h2{
+margin-bottom:25px;
+color:#203a43;
+}
+
+
+
+/* EVENT INFO */
+
+.event-info{
+margin-bottom:25px;
+text-align:left;
+}
+
+.event-info p{
+margin:8px 0;
+font-size:16px;
+color:#555;
+}
+
+.event-info strong{
+color:#203a43;
+}
+
+
+
+/* BUTTON GROUP */
+
+.button-group{
+display:flex;
+gap:15px;
+justify-content:center;
+}
+
+
+
+/* CANCEL BUTTON */
+
+.cancel-btn{
+flex:1;
+padding:12px;
+border:none;
+background:#ccc;
+border-radius:6px;
+cursor:pointer;
+}
+
+
+
+/* CONFIRM BUTTON */
+
+.confirm-btn{
+flex:1;
+padding:12px;
+border:none;
+color:white;
+background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+border-radius:6px;
+cursor:pointer;
+}
+
+
+
+/* HOVER */
+
+.confirm-btn:hover{
+opacity:0.9;
+}
+
+.cancel-btn:hover{
+background:#b5b5b5;
+}
